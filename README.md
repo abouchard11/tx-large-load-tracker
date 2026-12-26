@@ -1,6 +1,10 @@
-# Texas large-load tracker
+<h1 align="center">Texas large-load tracker</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23502963.svg)](https://doi.org/10.5281/zenodo.23502963)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23502963"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23502963.svg" alt="DOI"></a>
+</p>
+
+<p align="center"><b>Daily digest of ERCOT and Texas large-load interconnection filings.</b></p>
 
 Watches the public record on large-load (mostly data-center) interconnection in ERCOT and writes a
 dated digest: what changed since the last run, which deadlines are coming, and whether every source
@@ -72,3 +76,7 @@ ops/                 LaunchAgent plist
   document's own date.
 - This tracks filings and coverage. It is not legal advice and it does not predict which projects
   clear the audit.
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
