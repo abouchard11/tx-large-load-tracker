@@ -11,10 +11,6 @@ as the lead engine for a "Houston Data Center Permitting Accelerator."
 - Its ERCOT task-force URLs returned 404s and two news sites blocked or 404'd it, and the runs kept
   going as if nothing was wrong. This tracker treats blocked, failed or empty sources as failures
   and doesn't advance their state.
-- No outreach was ever logged. The contact database was mostly guessed email patterns. The revenue
-  table was an untested projection.
-- A Gmail app password sat in plain text in its docs and config. It was redacted on 2026-10-06; the
-  password itself still has to be revoked in the Google account.
 
 ## What changed in Texas since (as of 2026-10-06)
 - ~474 GW of large-load requests in ERCOT, ~90% data centers (governor, Aug 3, 2026).
