@@ -1,8 +1,7 @@
 # tx-large-load-tracker: agent contract
 
 - Purpose: keep a current, sourced view of ERCOT/Texas large-load interconnection, through the
-  Dec 10, 2026 audit filing and the Dec 17 PUC meeting. It backs Alex's interview prep for
-  Anthropic's Transaction Manager (data-center capacity) role.
+  Dec 10, 2026 audit filing and the Dec 17 PUC meeting.
 - Verify: `python3 -m unittest discover -s tests` (offline, must pass on /usr/bin/python3 3.9).
   Live check: `python3 track.py run`; exit 2 = a source failed. Read `reports/latest.md`.
 - Standard library only. The LaunchAgent runs /usr/bin/python3, so don't add dependencies.
